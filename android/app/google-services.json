@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63997404058",
+    "project_id": "assignment6-b65e4",
+    "storage_bucket": "assignment6-b65e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63997404058:android:5c4cebe64f671c9f9ad023",
+        "android_client_info": {
+          "package_name": "com.violetta.coffeejournal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REPLACE_WITH_FIREBASE_ANDROID_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
